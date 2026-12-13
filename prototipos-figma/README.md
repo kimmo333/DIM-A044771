@@ -3,7 +3,7 @@
 ---
 
 ## Exercício 1 — Opção C: Landing Page de Evento (Web)
-**Projeto:** IPMAIA Tech & Gaming Fest 2026  
+**Projeto:** IPMAIA Tech & Gaming Fest 2027  
 **Link do Protótipo (Figma):** [Abrir Protótipo no Figma](https://www.figma.com/design/XQbmcihqQq9FfznpGAlPim/Landing-Page?t=Mw2TSNHzrLYUViXC-1)
 
 ### Wireframe
