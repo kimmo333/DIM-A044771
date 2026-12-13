@@ -7,7 +7,8 @@
 **Link do Protótipo (Figma):** [Abrir Protótipo no Figma](https://www.figma.com/design/XQbmcihqQq9FfznpGAlPim/Landing-Page?t=Mw2TSNHzrLYUViXC-1)
 
 ### Wireframe
-![Wireframe Landing Page IPMAIA]<img width="420" height="845" alt="Screenshot 2026-12-13 201927" src="https://github.com/user-attachments/assets/4b3fa663-7d98-403f-b837-5afdf3f35561" /> 
+![Wireframe Landing Page IPMAIA]<img width="415" height="840" alt="Screenshot 2026-12-13 203526" src="https://github.com/user-attachments/assets/892394e1-99d3-430b-ae07-a9106001188f" />
+
 
 
 ### Trabalho em Curso (Inacabado)
