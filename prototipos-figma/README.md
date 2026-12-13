@@ -1,6 +1,6 @@
 # Protótipos de Alta Definição (Figma)
 
-Documentação dos protótipos de alta definição desenvolvidos no Figma, incluindo wireframes, registos do trabalho em curso e licenças dos recursos externos utilizados.
+Documentação dos protótipos de alta definição desenvolvidos no Figma, incluindo wireframes comentados, registos do trabalho em curso e licenças dos recursos externos utilizados.
 
 * [Exercício 1 — Landing Page de Evento (Web)](#exercício-1--opção-c-landing-page-de-evento-web)
 * [Exercício 2 — Ementa Digital via QR Code (Mobile)](#exercício-2--opção-d-ementa-digital-via-qr-code-mobile)
@@ -17,6 +17,8 @@ Documentação dos protótipos de alta definição desenvolvidos no Figma, inclu
 <p align="center">
   <img src="https://github.com/user-attachments/assets/892394e1-99d3-430b-ae07-a9106001188f" alt="Wireframe Landing Page IPMAIA" width="320" />
 </p>
+
+> **Comentário ao Wireframe:** A estrutura foi desenhada num fluxo vertical único (*single-page*) para facilitar a consulta rápida do evento. Optou-se por uma barra de navegação fixa no topo com âncoras diretas para cada secção e um botão de chamada à ação (*Comprar Bilhete*) em destaque. A secção inicial (*Hero*) concentra a informação essencial (título, data, local e slogan) sobre uma área reservada para a imagem de destaque, seguida de blocos bem segmentados para o programa, oradores, bilheteira, acessos e patrocínios, garantindo uma leitura clara e hierarquizada.
 
 ### Trabalho em Curso (Inacabado)
 | Etapa 1 | Etapa 2 | Etapa 3 |
@@ -40,6 +42,8 @@ Documentação dos protótipos de alta definição desenvolvidos no Figma, inclu
 <p align="center">
   <img src="https://github.com/user-attachments/assets/bbe46be5-e00f-43d1-b3df-2cd68ce2a29e" alt="Wireframe Ementa Taberna da Maia" width="300" />
 </p>
+
+> **Comentário ao Wireframe:** Pensado para consulta rápida em telemóvel após a leitura de um código QR, o layout utiliza o formato *Android Compact* com navegação por separadores no topo (*Entradas, Pratos, Sobremesas, Bebidas*) para evitar *scroll* excessivo. Os *Destaques do Chefe* e a faixa de *Happy Hour* foram colocados logo no início para captar atenção imediata. Nas restantes secções, optou-se por listas limpas apenas em texto com preços alinhados à direita, reservando a informação detalhada (ingredientes e alergénios) para janelas sobrepostas (*overlays*) de modo a não sobrecarregar visualmente o ecrã.
 
 ### Trabalho em Curso (Inacabado)
 | Etapa 1 | Etapa 2 | Etapa 3 |
